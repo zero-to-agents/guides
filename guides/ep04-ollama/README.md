@@ -2,7 +2,7 @@
 
 # EP04 · Ollama: your first local model in five minutes
 
-**Zero to Agents** · Level 1 · Mac · (video link added when the episode goes live)
+**Zero to Agents** · Level 1 · Mac · [Watch the video](https://youtu.be/QuocyVfv3Yo)
 
 > Run AI models locally on your Mac with Ollama: install it, pull Qwen 3.5, chat in the terminal, check what fits your RAM, and call the local API. Free and private.
 

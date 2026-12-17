@@ -2,7 +2,7 @@
 
 # EP05 · Which local AI model fits your Mac?
 
-**Zero to Agents** · Level 1 · Mac · (video link added when the episode goes live)
+**Zero to Agents** · Level 1 · Mac · [Watch the video](https://youtu.be/GveG5dhkKw4)
 
 > Find the biggest local AI model your Mac can run: what parameters and quantization mean, how much memory the GPU gets, a free Ollama speed test, and a chart from 8 GB to 128 GB.
 
